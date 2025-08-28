@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Services</title>
+    <!-- css links -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <header>
+    <nav class="flex justify-between mx-10 my-2 items-center">
+      <div class="flex gap-2">
+        <a href="/"><img src="assets/logo.png" alt="logo" class="w-12" /></a>
+        <p class="text-green-700 font-bold">
+          Emergency <br />
+          Service
+        </p>
+      </div>
+      <ul class="flex gap-2">
+        <li
+          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500"
+        >
+          <p>0</p>
+          <img src="assets/heart.png" alt="" class="h-5 w-auto" />
+        </li>
+        <li
+          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500"
+        >
+          <p>100</p>
+          <img src="assets/coin.png" alt="" class="h-5 w-auto" />
+        </li>
+        <li
+          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500"
+        >
+          <p>0</p>
+          <p>Copy</p>
+        </li>
+      </ul>
+    </nav>
+    <div
+      class="bg-gradient-to-r from-emerald-950 via-emerald-700 to-emerald-950 flex flex-col justify-center items-center h-50"
+    >
+      <img src="assets/logo-dark.png" alt="logo" class="w-15" />
+      <h1 class="text-xl font-bold text-white mt-2">
+        Emergency Service Directory
+      </h1>
+      <p class="text-white mt-2">
+        Government Emergency Services at Your Fingertip – A Project by
+        Government of the People’s Republic of Bangladesh
+      </p>
+    </div>
+  </header>
+  <body>
+    <main class="">
+      <section class="cards bg-green-200">
+        <div class="w-60 h-60 bg-white shadow-sm rounded-md p-3">
+          <div class="flex justify-between">
+            <img src="assets/emergency.png" alt="emergency" class="w-6" />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div>
+            <p class="font-bold text-sm">National Emergency Number</p>
+            <p class="text-sm">National Emergency</p>
+          </div>
+          <div>
+            <p class="font-bold">999</p>
+            <p class="bg-gray-100 rounded-xl w-8 text-center text-sm">All</p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button class="w-26 p-1 border border-gray-300 rounded-md">
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button class="w-26 p-1 bg-green-500 text-white rounded-md">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="callhistory"></section>
+    </main>
+    <script src="script/script.js"></script>
+  </body>
+</html>
