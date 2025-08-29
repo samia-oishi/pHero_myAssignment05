@@ -21,7 +21,7 @@
     />
   </head>
   <header>
-    <nav class="flex justify-between mx-10 my-2 items-center">
+    <nav class="flex justify-between mx-10 my-2 items-center max-sm:mx-5">
       <div class="flex gap-2">
         <a href="/"><img src="assets/logo.png" alt="logo" class="w-12" /></a>
         <p class="text-green-700 font-bold">
@@ -30,45 +30,51 @@
         </p>
       </div>
       <ul class="flex gap-2">
+        <!-- Heart -->
         <li
           class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500 transition duration-200"
         >
-          <p>0</p>
+          <p id="heartCount">0</p>
           <img src="assets/heart.png" alt="" class="h-5 w-auto" />
         </li>
+        <!-- Coin -->
         <li
           class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500 transition duration-200"
         >
-          <p>100</p>
+          <p id="coinCount">100</p>
           <img src="assets/coin.png" alt="" class="h-5 w-auto" />
         </li>
+        <!-- Copy -->
         <li
           class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500 transition duration-200"
         >
-          <p>0</p>
+          <p id="copyCount">0</p>
           <p>Copy</p>
         </li>
       </ul>
     </nav>
     <div
-      class="bg-gradient-to-r from-emerald-950 via-emerald-700 to-emerald-950 flex flex-col justify-center items-center h-50"
+      class="bg-gradient-to-r from-emerald-950 via-emerald-700 to-emerald-950 flex flex-col justify-center items-center h-50 w-full"
     >
-      <img src="assets/logo-dark.png" alt="logo" class="w-15" />
-      <h1 class="text-xl font-bold text-white mt-2">
+      <img src="assets/logo-dark.png" alt="logo" class="w-15 max-sm:w-12" />
+      <h1 class="text-xl font-bold text-white mt-2 max-sm:text-lg">
         Emergency Service Directory
       </h1>
-      <p class="text-white mt-2">
+      <p class="text-white mt-2 max-sm:text-sm max-sm:mx-5 text-center">
         Government Emergency Services at Your Fingertip – A Project by
         Government of the People’s Republic of Bangladesh
       </p>
     </div>
   </header>
   <body>
-    <main class="flex">
+    <main class="flex max-sm:block">
       <section
-        class="cards bg-green-100 px-10 py-5 flex flex-wrap gap-5 justify-start"
+        class="cards bg-green-100 pl-10 py-5 flex flex-wrap gap-5 justify-start max-sm:justify-center max-sm:px-3"
       >
-        <div class="w-65 h-60 bg-white shadow-md rounded-md p-5" id="card1">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card1"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/emergency.png"
@@ -106,7 +112,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card2">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card2"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/police.png"
@@ -144,7 +153,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card3">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card3"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/fire-service.png"
@@ -182,7 +194,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card4">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card4"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/ambulance.png"
@@ -220,7 +235,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card5">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card5"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/emergency.png"
@@ -258,7 +276,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card6">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card6"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/emergency.png"
@@ -296,7 +317,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card7">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card7"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/emergency.png"
@@ -334,7 +358,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card8">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card8"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/brac.png"
@@ -372,7 +399,10 @@
             </div>
           </div>
         </div>
-        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card9">
+        <div
+          class="w-65 h-60 bg-white shadow-md rounded-md p-5 max-sm:w-75"
+          id="card9"
+        >
           <div class="flex justify-between mb-3">
             <img
               src="assets/emergency.png"
@@ -411,18 +441,20 @@
           </div>
         </div>
       </section>
-      <section class="callhistory bg-green-100 py-5 pr-10">
-        <div
-          class="p-6 flex justify-between w-80 bg-white shadow-md rounded-md items-center"
-        >
-          <p class="font-bold">
-            <i class="fa-regular fa-clock text-gray-600"></i> Call History
-          </p>
-          <button
-            class="w-15 p-1 rounded-full bg-green-500 border text-white border-green-600 hover:bg-red-500 hover:border-red-600 transition duration-200"
-          >
-            Clear
-          </button>
+      <section class="callhistory bg-green-100 py-5 pr-10 max-sm:px-10">
+        <div class="p-6 w-85 h-full bg-white shadow-md rounded-md">
+          <div class="flex justify-between items-center">
+            <p class="font-bold">
+              <i class="fa-regular fa-clock text-gray-600"></i> Call History
+            </p>
+            <button
+              class="w-15 p-1 rounded-full bg-green-500 border text-white border-green-600 hover:bg-red-500 hover:border-red-600 transition duration-200"
+              id="clearHistoryBtn"
+            >
+              Clear
+            </button>
+          </div>
+          <div class="mt-3 w-72 space-y-2" id="historyList"></div>
         </div>
       </section>
     </main>
