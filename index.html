@@ -31,19 +31,19 @@
       </div>
       <ul class="flex gap-2">
         <li
-          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500"
+          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500 transition duration-200"
         >
           <p>0</p>
           <img src="assets/heart.png" alt="" class="h-5 w-auto" />
         </li>
         <li
-          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500"
+          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500 transition duration-200"
         >
           <p>100</p>
           <img src="assets/coin.png" alt="" class="h-5 w-auto" />
         </li>
         <li
-          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500"
+          class="bg-green-200 w-15 h-7 rounded-3xl flex justify-center items-center gap-1 p-2 text-10px hover:text-white hover:bg-green-500 transition duration-200"
         >
           <p>0</p>
           <p>Copy</p>
@@ -64,36 +64,367 @@
     </div>
   </header>
   <body>
-    <main class="">
-      <section class="cards bg-green-200">
-        <div class="w-60 h-60 bg-white shadow-sm rounded-md p-3">
-          <div class="flex justify-between">
-            <img src="assets/emergency.png" alt="emergency" class="w-6" />
+    <main class="flex">
+      <section
+        class="cards bg-green-100 px-10 py-5 flex flex-wrap gap-5 justify-start"
+      >
+        <div class="w-65 h-60 bg-white shadow-md rounded-md p-5" id="card1">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/emergency.png"
+              alt="emergency"
+              class="w-7 p-1 bg-red-200 rounded"
+            />
             <button><i class="fa-regular fa-heart"></i></button>
           </div>
-          <div>
+          <div class="mb-4">
             <p class="font-bold text-sm">National Emergency Number</p>
-            <p class="text-sm">National Emergency</p>
+            <p class="text-sm text-gray-600">National Emergency</p>
           </div>
-          <div>
-            <p class="font-bold">999</p>
-            <p class="bg-gray-100 rounded-xl w-8 text-center text-sm">All</p>
+          <div class="mb-5">
+            <p class="font-bold mb-2">999</p>
+            <p
+              class="bg-gray-100 rounded-xl w-8 text-center text-sm p-1 text-gray-600"
+            >
+              All
+            </p>
           </div>
           <div class="flex justify-center gap-1 items-center">
             <div>
-              <button class="w-26 p-1 border border-gray-300 rounded-md">
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
                 <i class="fa-regular fa-copy"></i>Copy
               </button>
             </div>
             <div>
-              <button class="w-26 p-1 bg-green-500 text-white rounded-md">
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card2">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/police.png"
+              alt="police"
+              class="w-7 bg-blue-200 rounded"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Police Helpline Number</p>
+            <p class="text-sm text-gray-600">Police</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">999</p>
+            <p
+              class="bg-gray-100 rounded-xl w-12 text-center text-sm p-1 text-gray-600"
+            >
+              Police
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card3">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/fire-service.png"
+              alt="emergency"
+              class="w-7 bg-red-200 rounded p-0.5"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Fire Service Number</p>
+            <p class="text-sm text-gray-600">Fire Service</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">999</p>
+            <p
+              class="bg-gray-100 rounded-xl w-9 text-center text-sm p-1 text-gray-600"
+            >
+              Fire
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card4">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/ambulance.png"
+              alt="emergency"
+              class="w-7 bg-red-200 rounded p-0.5"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Ambulance Service</p>
+            <p class="text-sm text-gray-600">Ambulance</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">1994-999999</p>
+            <p
+              class="bg-gray-100 rounded-xl w-13 text-center text-sm p-1 text-gray-600"
+            >
+              Health
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card5">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/emergency.png"
+              alt="emergency"
+              class="w-7 p-1 bg-red-200 rounded"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Women & Child Helpline</p>
+            <p class="text-sm text-gray-600">Women & Child Helpline</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">109</p>
+            <p
+              class="bg-gray-100 rounded-xl w-9 text-center text-sm p-1 text-gray-600"
+            >
+              Help
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card6">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/emergency.png"
+              alt="emergency"
+              class="w-7 p-1 rounded bg-red-200"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Anti-Corruption Helpline</p>
+            <p class="text-sm text-gray-600">Anti-Corruption</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">106</p>
+            <p
+              class="bg-gray-100 rounded-xl w-10 text-center text-sm p-1 text-gray-600"
+            >
+              Govt.
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card7">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/emergency.png"
+              alt="emergency"
+              class="w-7 p-1 rounded bg-red-200"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Electricity Helpline</p>
+            <p class="text-sm text-gray-600">Electricity Outage</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">16216</p>
+            <p
+              class="bg-gray-100 rounded-xl w-16 text-center text-sm p-1 text-gray-600"
+            >
+              Electricity
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card8">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/brac.png"
+              alt="emergency"
+              class="w-7 rounded bg-red-200"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Brac Helpline</p>
+            <p class="text-sm">Brac</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">16445</p>
+            <p
+              class="bg-gray-100 rounded-xl w-10 text-center text-sm p-1 text-gray-600"
+            >
+              NGO
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="w-65 h-60 bg-white shadow-sm rounded-md p-5" id="card9">
+          <div class="flex justify-between mb-3">
+            <img
+              src="assets/emergency.png"
+              alt="emergency"
+              class="w-7 p-1 rounded bg-red-200"
+            />
+            <button><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="mb-4">
+            <p class="font-bold text-sm">Bangladesh Railway Helpline</p>
+            <p class="text-sm text-gray-600">Bangladesh Railway</p>
+          </div>
+          <div class="mb-5">
+            <p class="font-bold mb-2">163</p>
+            <p
+              class="bg-gray-100 rounded-xl w-12 text-center text-sm p-1 text-gray-600"
+            >
+              Travel
+            </p>
+          </div>
+          <div class="flex justify-center gap-1 items-center">
+            <div>
+              <button
+                class="w-28 p-1 border border-gray-300 rounded-md hover:bg-gray-500 hover:text-white hover:border-gray-600 transition duration-200"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+            </div>
+            <div>
+              <button
+                class="w-28 p-1 border border-green-600 bg-green-500 text-white rounded-md hover:bg-black hover:border-black transition duration-200"
+              >
                 <i class="fa-solid fa-phone"></i>Call
               </button>
             </div>
           </div>
         </div>
       </section>
-      <section class="callhistory"></section>
+      <section class="callhistory bg-green-100 py-5 pr-10">
+        <div
+          class="p-6 flex justify-between w-80 bg-white shadow-md rounded-md items-center"
+        >
+          <p class="font-bold">
+            <i class="fa-regular fa-clock text-gray-600"></i> Call History
+          </p>
+          <button
+            class="w-15 p-1 rounded-full bg-green-500 border text-white border-green-600 hover:bg-red-500 hover:border-red-600 transition duration-200"
+          >
+            Clear
+          </button>
+        </div>
+      </section>
     </main>
     <script src="script/script.js"></script>
   </body>
